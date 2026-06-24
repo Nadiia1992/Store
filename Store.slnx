@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ProductContext/ProductContext.csproj" Id="ef711208-4088-43b4-8f5b-e763b1782166" />
+  <Project Path="Products/ClassLibrary.csproj" />
+  <Project Path="Store/Store.csproj" />
+</Solution>
